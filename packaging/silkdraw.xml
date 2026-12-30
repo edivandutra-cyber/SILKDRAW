@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-silkdraw">
+    <comment>Projeto SilkDraw</comment>
+    <comment xml:lang="en">SilkDraw Project</comment>
+    <generic-icon name="silkdraw"/>
+    <glob pattern="*.sdr"/>
+  </mime-type>
+</mime-info>

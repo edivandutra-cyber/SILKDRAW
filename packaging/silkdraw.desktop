@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=SilkDraw
+Comment=Editor vetorial nativo estilo CorelDRAW
+GenericName=Editor Vetorial
+Exec=silkdraw %F
+Icon=silkdraw
+Terminal=false
+Categories=Graphics;VectorGraphics;
+Keywords=vetor;bezier;desenho;svg;corel;cdr;
+MimeType=application/x-silkdraw;image/svg+xml;application/vnd.corel-draw;
+StartupNotify=true
+StartupWMClass=silkdraw

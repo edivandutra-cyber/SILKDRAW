@@ -1,0 +1,9 @@
+Coloque aqui o conversor cdr2svg.exe (Windows 64-bit) para habilitar
+a importacao direta de arquivos CorelDRAW (.cdr/.cmx) no Windows sem
+depender do LibreOffice/Inkscape.
+
+O SilkDraw procura este arquivo automaticamente em:
+  app/assets/native/windows-x64/cdr2svg.exe
+
+Se o conversor nativo nao estiver presente, o SilkDraw tenta usar
+LibreOffice (soffice.exe) ou Inkscape instalados no sistema.

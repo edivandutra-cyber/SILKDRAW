@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=/usr/bin/silkdraw
+Exec=/usr/bin/silkdraw --make-thumbnail %i %o %s
+MimeType=application/x-silkdraw;application/vnd.corel-draw;application/x-cdr;image/x-cdr;application/coreldraw;application/x-coreldraw;application/cdr;image/cdr;

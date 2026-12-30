@@ -1,0 +1,20 @@
+Collecting PySide6==6.8.3
+  Downloading PySide6-6.8.3-cp39-abi3-win_amd64.whl.metadata (5.7 kB)
+Collecting shiboken6==6.8.3 (from PySide6==6.8.3)
+  Downloading shiboken6-6.8.3-cp39-abi3-win_amd64.whl.metadata (2.8 kB)
+Collecting PySide6-Essentials==6.8.3 (from PySide6==6.8.3)
+  Downloading PySide6_Essentials-6.8.3-cp39-abi3-win_amd64.whl.metadata (4.1 kB)
+Collecting PySide6-Addons==6.8.3 (from PySide6==6.8.3)
+  Downloading PySide6_Addons-6.8.3-cp39-abi3-win_amd64.whl.metadata (4.4 kB)
+Downloading PySide6-6.8.3-cp39-abi3-win_amd64.whl (561 kB)
+   ---------------------------------------- 561.1/561.1 kB 4.0 MB/s eta 0:00:00
+Downloading PySide6_Addons-6.8.3-cp39-abi3-win_amd64.whl (127.9 MB)
+   --------------------------------------- 127.9/127.9 MB 26.4 MB/s eta 0:00:00
+Downloading PySide6_Essentials-6.8.3-cp39-abi3-win_amd64.whl (72.2 MB)
+   ---------------------------------------- 72.2/72.2 MB 39.5 MB/s eta 0:00:00
+Downloading shiboken6-6.8.3-cp39-abi3-win_amd64.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 25.4 MB/s eta 0:00:00
+Installing collected packages: shiboken6, PySide6-Essentials, PySide6-Addons, PySide6
+  WARNING: The scripts pyside6-assistant.exe, pyside6-balsam.exe, pyside6-balsamui.exe, pyside6-deploy.exe, pyside6-designer.exe, pyside6-genpyi.exe, pyside6-linguist.exe, pyside6-lrelease.exe, pyside6-lupdate.exe, pyside6-metaobjectdump.exe, pyside6-project.exe, pyside6-qml.exe, pyside6-qmlcachegen.exe, pyside6-qmlformat.exe, pyside6-qmlimportscanner.exe, pyside6-qmllint.exe, pyside6-qmlls.exe, pyside6-qmltyperegistrar.exe, pyside6-qsb.exe, pyside6-qtpy2cpp.exe, pyside6-rcc.exe, pyside6-svgtoqml.exe and pyside6-uic.exe are installed in 'C:\Python312\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed PySide6-6.8.3 PySide6-Addons-6.8.3 PySide6-Essentials-6.8.3 shiboken6-6.8.3
